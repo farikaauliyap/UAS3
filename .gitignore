@@ -112,3 +112,15 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Local OS, IDE, CAD raw files, and secrets
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+.env
+.env.*
+*.step
+*.stp
+/anti-slop/
