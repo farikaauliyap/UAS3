@@ -173,6 +173,7 @@ public static class LabInteractionSetupTool
     public static void WireAllInteractions()
     {
         EnsureInspectManager();
+        EnsureStartAndGraphicsMenu();
         WirePlayerInteractor();
         WireSideShowcases();
         LaptopExplodeController exploder = WireCentralLaptopExplodedView();
@@ -181,7 +182,16 @@ public static class LabInteractionSetupTool
         if (exploder != null)
             EditorSceneManager.MarkSceneDirty(exploder.gameObject.scene);
 
-        Debug.Log("Interaksi Lab selesai dipasang! Klik Play: dekati Meja Konsol / tekan [X] untuk Exploded View, dan klik komponen mana saja untuk Focus Inspect 360° + Hologram.");
+        Debug.Log("Interaksi Lab selesai dipasang! Klik Play: atur kualitas & FPS di layar awal, dekati konsol atau tekan X untuk Exploded View, dan klik komponen untuk Focus Inspect.");
+    }
+
+    [MenuItem("Tools/Add Start & Quality Menu")]
+    public static void AddStartAndQualityMenu()
+    {
+        StartAndGraphicsMenu menu = EnsureStartAndGraphicsMenu();
+        EditorSceneManager.MarkSceneDirty(menu.gameObject.scene);
+        Selection.activeGameObject = menu.gameObject;
+        Debug.Log("Start Screen + Quality & FPS Selector berhasil dipasang! Klik Play untuk langsung mencoba, atau tekan Tab kapan saja saat di lab.");
     }
 
     private static void EnsureInspectManager()
@@ -192,6 +202,17 @@ public static class LabInteractionSetupTool
             GameObject obj = new GameObject("InspectManager");
             obj.AddComponent<InspectManager>();
         }
+    }
+
+    private static StartAndGraphicsMenu EnsureStartAndGraphicsMenu()
+    {
+        StartAndGraphicsMenu menu = Object.FindAnyObjectByType<StartAndGraphicsMenu>();
+        if (menu == null)
+        {
+            GameObject obj = new GameObject("StartAndGraphicsMenu");
+            menu = obj.AddComponent<StartAndGraphicsMenu>();
+        }
+        return menu;
     }
 
     private static void WirePlayerInteractor()

@@ -51,7 +51,8 @@ public class FirstPersonController : MonoBehaviour
 
     private void Start()
     {
-        SetCursorLocked(true);
+        if (movementEnabled)
+            SetCursorLocked(true);
     }
 
     private void OnDestroy()
