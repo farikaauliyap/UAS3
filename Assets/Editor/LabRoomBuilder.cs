@@ -54,10 +54,11 @@ public static class LabRoomBuilder
 
         PopulateCenterLaptop(laptopAnchor);
 
-        // Automatically attach FPS Player, Adam Osborne Hologram, and all Lab Interactions
+        // Automatically attach FPS Player, Adam Osborne Hologram, Interactions, and Open Internal Laptop Showcase
         PlayerSetupTool.SetupPlayerInCurrentScene();
         HologramSetupTool.AddHologramToScene();
         LabInteractionSetupTool.WireAllInteractions();
+        InternalLaptopAssemblyTool.BuildInternalLaptopAssembly();
 
         EditorSceneManager.MarkSceneDirty(scene);
         bool saved = EditorSceneManager.SaveScene(scene, ScenePath);
