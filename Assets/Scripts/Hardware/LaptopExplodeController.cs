@@ -12,6 +12,9 @@ public class LaptopExplodeController : MonoBehaviour
         public Vector3 assembledLocalPos;
         public Vector3 explodedLocalPos;
         public bool hideWhenAssembled;
+
+        [NonSerialized] public BoxCollider hoverBounds;
+        [NonSerialized] public List<MeshCollider> hoverSurfaces;
     }
 
     [SerializeField] private float transitionSpeed = 3.2f;
@@ -30,7 +33,57 @@ public class LaptopExplodeController : MonoBehaviour
 
     private void Start()
     {
+        foreach (ExplodePart part in parts)
+        {
+            if (part.partTransform == null || part.inspectable == null) continue;
+
+            part.hoverBounds = part.partTransform.GetComponent<BoxCollider>();
+            part.hoverSurfaces = new List<MeshCollider>();
+            foreach (MeshFilter filter in part.partTransform.GetComponentsInChildren<MeshFilter>(true))
+            {
+                if (filter.sharedMesh == null || !filter.TryGetComponent(out MeshRenderer renderer) || !renderer.enabled)
+                    continue;
+
+                var surface = new GameObject("Hover Surface");
+                surface.layer = LayerMask.NameToLayer("Ignore Raycast");
+                surface.transform.SetParent(filter.transform, false);
+                var collider = surface.AddComponent<MeshCollider>();
+                collider.excludeLayers = ~0;
+                collider.sharedMesh = filter.sharedMesh;
+                part.hoverSurfaces.Add(collider);
+            }
+        }
+
         ApplyProgress(0f);
+    }
+
+    public InspectableComponent FindHoverTarget(Ray ray, float maxDistance)
+    {
+        InspectableComponent surfaceTarget = null;
+        InspectableComponent boundsTarget = null;
+        float nearestSurface = maxDistance;
+        float nearestBounds = maxDistance;
+        foreach (ExplodePart part in parts)
+        {
+            if (part.hoverBounds == null || !part.hoverBounds.enabled || !part.hoverBounds.gameObject.activeInHierarchy)
+                continue;
+            if (!part.hoverBounds.Raycast(ray, out RaycastHit boundsHit, maxDistance)) continue;
+
+            if (boundsHit.distance < nearestBounds)
+            {
+                nearestBounds = boundsHit.distance;
+                boundsTarget = part.inspectable;
+            }
+
+            foreach (MeshCollider surface in part.hoverSurfaces)
+            {
+                if (!surface.gameObject.activeInHierarchy || !surface.Raycast(ray, out RaycastHit hit, nearestSurface)) continue;
+                nearestSurface = hit.distance;
+                surfaceTarget = part.inspectable;
+            }
+        }
+
+        return surfaceTarget != null ? surfaceTarget : boundsTarget;
     }
 
     private void Update()

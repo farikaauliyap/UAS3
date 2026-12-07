@@ -3652,6 +3652,7 @@ MonoBehaviour:
   shortSpec: Samsung 980 PRO 1 TB, antarmuka PCIe NVMe
   description: Sistem operasi, aplikasi, dan seluruh dokumen tersimpan permanen di sini dalam bentuk memori flash. Karena tidak memakai piringan berputar seperti hard disk lama, proses menyalakan laptop dan membuka file terasa jauh lebih cepat.
   requiresExplodedView: 1
+  linkedShowcase: {fileID: 496304676}
 --- !u!65 &207266275
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4761,6 +4762,7 @@ MonoBehaviour:
   shortSpec: Kipas blower pipih dengan pengaturan kecepatan otomatis
   description: Kipas tipis ini menyedot udara dingin dari celah bawah laptop, lalu meniupkannya melewati sirip pendingin. Kecepatan putarnya naik otomatis ketika beban kerja CPU atau GPU meningkat.
   requiresExplodedView: 1
+  linkedShowcase: {fileID: 823868117}
 --- !u!65 &282549210
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4923,6 +4925,7 @@ MonoBehaviour:
   shortSpec: Sepasang ruang akustik kiri dan kanan dengan konektor 4-pin
   description: Sinyal suara dari motherboard diubah menjadi getaran udara oleh sepasang driver kecil di kiri dan kanan bodi. Kotak hitam di sekelilingnya berfungsi sebagai ruang resonansi supaya suara tidak terdengar cempreng meski ruang laptop sempit.
   requiresExplodedView: 1
+  linkedShowcase: {fileID: 1287070975}
 --- !u!65 &290215347
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4942,7 +4945,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.38, y: 0.1, z: 0.16}
+  m_Size: {x: 0.38, y: 0.14, z: 0.24}
   m_Center: {x: 0, y: -0.000000024214387, z: 0}
 --- !u!4 &290215348
 Transform:
@@ -10771,6 +10774,7 @@ MonoBehaviour:
   shortSpec: Port RJ-45 Ethernet, HDMI, USB Type-A, USB-C, dan jack audio
   description: Papan tambahan ini menampung colokan yang biasa kamu pakai di sisi laptop. Di sini terdapat port Ethernet RJ-45 untuk koneksi jaringan kabel yang stabil, port HDMI untuk layar tambahan, serta port USB dan audio.
   requiresExplodedView: 1
+  linkedShowcase: {fileID: 1021292692}
 --- !u!65 &653145247
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11925,6 +11929,7 @@ MonoBehaviour:
   shortSpec: Sel baterai lithium-ion dengan sirkuit pengaman daya
   description: Komponen ini yang membedakan laptop dari komputer meja karena menyimpan daya agar perangkat bisa dipakai di mana saja. Di dalamnya juga ada rangkaian pengatur arus supaya pengisian tetap stabil.
   requiresExplodedView: 1
+  linkedShowcase: {fileID: 1256471352}
 --- !u!65 &723056366
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11944,8 +11949,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.52, y: 0.38010147, z: 0.37378448}
-  m_Center: {x: 0.000000014901161, y: 0, z: 0}
+  m_Size: {x: 0.520000041, y: 0.511115849, z: 0.37941432}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!4 &723056367
 Transform:
   m_ObjectHideFlags: 0
@@ -12076,6 +12081,7 @@ MonoBehaviour:
   shortSpec: Permukaan kaca dengan papan sensor kapasitif dan kabel pita
   description: Di balik permukaannya yang rata, papan hijau kecil di bawahnya membaca perubahan muatan listrik dari sentuhan jari. Data posisi dan gestur lalu dikirim ke motherboard lewat kabel pita tipis.
   requiresExplodedView: 1
+  linkedShowcase: {fileID: 1327362797}
 --- !u!65 &730853748
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12148,6 +12154,7 @@ MonoBehaviour:
   shortSpec: PCB berlapis untuk jalur data dan distribusi daya
   description: Hampir semua komponen laptop bertemu di papan ini. Jalur tembaga halusnya mengalirkan listrik dari baterai sekaligus menjadi jembatan komunikasi antara prosesor, memori, penyimpanan, dan port samping.
   requiresExplodedView: 1
+  linkedShowcase: {fileID: 1190860036}
 --- !u!65 &734317930
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -13789,77 +13796,77 @@ MonoBehaviour:
   - partTransform: {fileID: 206092268}
     inspectable: {fileID: 206092266}
     assembledLocalPos: {x: 0.00009998679, y: 0.33738005, z: 0.3561}
-    explodedLocalPos: {x: 0.00009998679, y: 1.1773801, z: 0.4761}
+    explodedLocalPos: {x: 0, y: -0.14, z: 0.67}
     hideWhenAssembled: 0
   - partTransform: {fileID: 1958483112}
     inspectable: {fileID: 1958483110}
     assembledLocalPos: {x: 0, y: 0.039999843, z: -0.000000029802322}
-    explodedLocalPos: {x: 0, y: 0.77999985, z: -0.02000003}
+    explodedLocalPos: {x: 0, y: -0.3, z: -0.78}
     hideWhenAssembled: 0
   - partTransform: {fileID: 2040412534}
     inspectable: {fileID: 2040412532}
     assembledLocalPos: {x: 0, y: 0.012249947, z: 0}
-    explodedLocalPos: {x: 0, y: -0.007750053, z: 0}
+    explodedLocalPos: {x: 0, y: -0.48, z: 0}
     hideWhenAssembled: 0
   - partTransform: {fileID: 1404936522}
     inspectable: {fileID: 1404936520}
     assembledLocalPos: {x: -0.12, y: 0.035, z: 0.06}
-    explodedLocalPos: {x: -0.24, y: 0.44, z: 0.08}
+    explodedLocalPos: {x: -0.49, y: -0.27, z: 0.17}
     hideWhenAssembled: 1
   - partTransform: {fileID: 1191698797}
     inspectable: {fileID: 1191698795}
     assembledLocalPos: {x: 0.12, y: 0.035, z: 0.06}
-    explodedLocalPos: {x: 0.24, y: 0.44, z: 0.08}
+    explodedLocalPos: {x: 0.49, y: -0.27, z: 0.17}
     hideWhenAssembled: 1
   - partTransform: {fileID: 734317931}
     inspectable: {fileID: 734317929}
     assembledLocalPos: {x: 0, y: 0.03, z: 0.04}
-    explodedLocalPos: {x: 0, y: 0.24, z: 0.04}
+    explodedLocalPos: {x: 0, y: -0.21, z: 0.11}
     hideWhenAssembled: 1
   - partTransform: {fileID: 282549211}
     inspectable: {fileID: 282549209}
     assembledLocalPos: {x: -0.26, y: 0.035, z: 0.14}
-    explodedLocalPos: {x: -0.5, y: 0.48, z: 0.24}
+    explodedLocalPos: {x: -0.65, y: -0.27, z: 0.42}
     hideWhenAssembled: 1
   - partTransform: {fileID: 1230745278}
     inspectable: {fileID: 1230745276}
     assembledLocalPos: {x: 0, y: 0.042, z: 0.1}
-    explodedLocalPos: {x: 0, y: 0.62, z: 0.16}
+    explodedLocalPos: {x: 0, y: -0.22, z: 0.46}
     hideWhenAssembled: 1
   - partTransform: {fileID: 723056367}
     inspectable: {fileID: 723056365}
     assembledLocalPos: {x: 0, y: 0.028, z: -0.14}
-    explodedLocalPos: {x: 0, y: 0.12, z: -0.34}
+    explodedLocalPos: {x: -0.79, y: -0.24, z: -0.5}
     hideWhenAssembled: 1
   - partTransform: {fileID: 2143853577}
     inspectable: {fileID: 2143853575}
     assembledLocalPos: {x: 0.18, y: 0.035, z: -0.02}
-    explodedLocalPos: {x: 0.5, y: 0.36, z: -0.02}
+    explodedLocalPos: {x: 0.65, y: -0.27, z: -0.11}
     hideWhenAssembled: 1
   - partTransform: {fileID: 207266276}
     inspectable: {fileID: 207266274}
     assembledLocalPos: {x: -0.18, y: 0.035, z: -0.04}
-    explodedLocalPos: {x: -0.5, y: 0.32, z: -0.1}
+    explodedLocalPos: {x: -0.65, y: -0.27, z: -0.11}
     hideWhenAssembled: 1
   - partTransform: {fileID: 1539779803}
     inspectable: {fileID: 1539779801}
     assembledLocalPos: {x: 0.24, y: 0.035, z: 0.14}
-    explodedLocalPos: {x: 0.5, y: 0.44, z: 0.24}
+    explodedLocalPos: {x: 0.65, y: -0.27, z: 0.42}
     hideWhenAssembled: 1
   - partTransform: {fileID: 730853749}
     inspectable: {fileID: 730853747}
     assembledLocalPos: {x: 0, y: 0.042, z: -0.18}
-    explodedLocalPos: {x: 0, y: 0.44, z: -0.44}
+    explodedLocalPos: {x: -0.13, y: -0.27, z: -0.3}
     hideWhenAssembled: 1
   - partTransform: {fileID: 290215348}
     inspectable: {fileID: 290215346}
     assembledLocalPos: {x: 0, y: 0.025, z: -0.22}
-    explodedLocalPos: {x: 0, y: 0.08, z: -0.54}
+    explodedLocalPos: {x: 0.88, y: -0.24, z: -0.64}
     hideWhenAssembled: 1
   - partTransform: {fileID: 653145248}
     inspectable: {fileID: 653145246}
     assembledLocalPos: {x: 0.32, y: 0.032, z: -0.06}
-    explodedLocalPos: {x: 0.54, y: 0.22, z: -0.24}
+    explodedLocalPos: {x: 0.65, y: -0.27, z: -0.35}
     hideWhenAssembled: 1
 --- !u!4 &843159744
 Transform:
@@ -16646,35 +16653,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3deee8d0ab63d09419477db303787536, type: 3}
       propertyPath: m_LocalScale.x
-      value: 2.7477918
+      value: 2.24779272
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3deee8d0ab63d09419477db303787536, type: 3}
       propertyPath: m_LocalScale.y
-      value: 2.7477918
+      value: 2.24779272
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3deee8d0ab63d09419477db303787536, type: 3}
       propertyPath: m_LocalScale.z
-      value: 2.7477918
+      value: 2.24779272
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3deee8d0ab63d09419477db303787536, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.026111826
+      value: 0.0538652837
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3deee8d0ab63d09419477db303787536, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.06928444
+      value: 0.0391383134
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3deee8d0ab63d09419477db303787536, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.022729069
+      value: 9.62168E-05
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3deee8d0ab63d09419477db303787536, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.9570624
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3deee8d0ab63d09419477db303787536, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: 0.122115694
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3deee8d0ab63d09419477db303787536, type: 3}
       propertyPath: m_LocalRotation.y
@@ -16682,7 +16689,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3deee8d0ab63d09419477db303787536, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0.262905657
       objectReference: {fileID: 0}
     - target: {fileID: 2774220344278030320, guid: 3deee8d0ab63d09419477db303787536, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -18102,8 +18109,8 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!136 &1080509470
-CapsuleCollider:
+--- !u!64 &1080509470
+MeshCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -18120,11 +18127,10 @@ CapsuleCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.5
-  m_Height: 2
-  m_Direction: 1
-  m_Center: {x: 0, y: 0, z: 0}
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 10206, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!33 &1080509471
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -19918,6 +19924,7 @@ MonoBehaviour:
   shortSpec: Chip grafis khusus untuk pemrosesan paralel
   description: Kalau CPU mengurus instruksi umum secara berurutan, GPU membagi pekerjaan visual menjadi banyak proses paralel sekaligus. Hasilnya terasa saat kamu merender tampilan 3D, mengedit video, atau bermain game.
   requiresExplodedView: 1
+  linkedShowcase: {fileID: 746610290}
 --- !u!65 &1191698796
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -20350,6 +20357,7 @@ MonoBehaviour:
   shortSpec: Pipa tembaga dan sirip radiator pembuang panas
   description: Panas dari permukaan CPU dan GPU langsung diserap oleh pelat tembaga, lalu mengalir lewat pipa menuju deretan sirip di dekat kipas. Tanpa jalur ini, suhu prosesor akan cepat naik dan performanya langsung diturunkan sistem.
   requiresExplodedView: 1
+  linkedShowcase: {fileID: 649155103}
 --- !u!65 &1230745277
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -23416,6 +23424,7 @@ MonoBehaviour:
   shortSpec: Prosesor x86-64 dengan memori cache internal
   description: Bagian ini menjalankan instruksi dari sistem operasi dan setiap program yang sedang kamu buka. Mulai dari membuka browser sampai mengompilasi kode, semua perhitungan dasarnya diproses di sini.
   requiresExplodedView: 1
+  linkedShowcase: {fileID: 2048505099}
 --- !u!65 &1404936521
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -25611,6 +25620,7 @@ MonoBehaviour:
   shortSpec: Modul M.2 2230 untuk Wi-Fi 6E dan Bluetooth
   description: Modul kecil ini menangani seluruh koneksi nirkabel laptop, baik ke router Wi-Fi maupun perangkat Bluetooth. Di sudutnya ada dua titik sambungan antena yang jalurnya ditarik naik ke sekeliling bingkai layar agar sinyal lebih stabil.
   requiresExplodedView: 1
+  linkedShowcase: {fileID: 1575079926}
 --- !u!65 &1539779802
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -33909,6 +33919,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2048019676}
+  - component: {fileID: 2048019677}
   m_Layer: 0
   m_Name: Podium
   m_TagString: Untagged
@@ -33941,6 +33952,18 @@ Transform:
   - {fileID: 843159744}
   m_Father: {fileID: 901217617}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2048019677
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2048019675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1775d640fdb74aa69ed9dc84fcc4b2f4, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::PodiumSteps
 --- !u!1 &2048505098
 GameObject:
   m_ObjectHideFlags: 0
@@ -35074,6 +35097,7 @@ MonoBehaviour:
   shortSpec: Samsung 8 GB DDR4-3200, ukuran ringkas khusus laptop
   description: Program yang sedang berjalan menyimpan data aktifnya di RAM supaya CPU bisa mengambilnya jauh lebih cepat dibanding membaca dari SSD. Sifatnya sementara, jadi seluruh isinya langsung bersih begitu laptop dimatikan.
   requiresExplodedView: 1
+  linkedShowcase: {fileID: 1075267365}
 --- !u!65 &2143853576
 BoxCollider:
   m_ObjectHideFlags: 0

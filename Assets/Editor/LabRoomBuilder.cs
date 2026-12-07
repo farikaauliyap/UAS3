@@ -155,9 +155,12 @@ public static class LabRoomBuilder
         Transform group = CreateGroup("Podium", parent);
 
         // Low-profile circular floor emitter ring (keeps player outside orb while raycast clicks pass freely through glass)
-        CreateCylinder("OrbBase_Outer", group, new Vector3(0f, 0.045f, 0f), new Vector3(3.10f, 0.045f, 3.10f), metalMat);
+        GameObject outerBase = CreateCylinder("OrbBase_Outer", group, new Vector3(0f, 0.045f, 0f),
+            new Vector3(3.10f, 0.045f, 3.10f), metalMat, false);
+        outerBase.AddComponent<MeshCollider>().sharedMesh = outerBase.GetComponent<MeshFilter>().sharedMesh;
         CreateCylinder("OrbBase_GlowRing", group, new Vector3(0f, 0.095f, 0f), new Vector3(2.82f, 0.012f, 2.82f), glowMat, false);
         CreateCylinder("OrbBase_Core", group, new Vector3(0f, 0.105f, 0f), new Vector3(2.55f, 0.015f, 2.55f), topPadMat, false);
+        group.gameObject.AddComponent<PodiumSteps>();
 
         // Bottom & top pole cradle caps anchoring the glass sphere
         CreateCylinder("OrbPole_Bottom", group, new Vector3(0f, 0.20f, 0f), new Vector3(1.15f, 0.09f, 1.15f), whiteMat, false);

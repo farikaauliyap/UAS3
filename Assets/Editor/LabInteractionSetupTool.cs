@@ -44,7 +44,7 @@ public static class LabInteractionSetupTool
             "Bagian ini menjalankan instruksi dari sistem operasi dan setiap program yang sedang kamu buka. Mulai dari membuka browser sampai mengompilasi kode, semua perhitungan dasarnya diproses di sini.",
             0.16f,
             new Vector3(-0.12f, 0.035f, 0.06f),
-            new Vector3(-0.24f, 0.44f, 0.08f)
+            new Vector3(-0.49f, -0.27f, 0.17f)
         ),
         new ComponentInfo(
             "GPU",
@@ -55,7 +55,7 @@ public static class LabInteractionSetupTool
             "Kalau CPU mengurus instruksi umum secara berurutan, GPU membagi pekerjaan visual menjadi banyak proses paralel sekaligus. Hasilnya terasa saat kamu merender tampilan 3D, mengedit video, atau bermain game.",
             0.16f,
             new Vector3(0.12f, 0.035f, 0.06f),
-            new Vector3(0.24f, 0.44f, 0.08f)
+            new Vector3(0.49f, -0.27f, 0.17f)
         ),
         new ComponentInfo(
             "Motherboard",
@@ -66,7 +66,7 @@ public static class LabInteractionSetupTool
             "Hampir semua komponen laptop bertemu di papan ini. Jalur tembaga halusnya mengalirkan listrik dari baterai sekaligus menjadi jembatan komunikasi antara prosesor, memori, penyimpanan, dan port samping.",
             0.64f,
             new Vector3(0f, 0.030f, 0.04f),
-            new Vector3(0f, 0.24f, 0.04f)
+            new Vector3(0f, -0.21f, 0.11f)
         ),
         new ComponentInfo(
             "CoolingFan",
@@ -77,7 +77,7 @@ public static class LabInteractionSetupTool
             "Kipas tipis ini menyedot udara dingin dari celah bawah laptop, lalu meniupkannya melewati sirip pendingin. Kecepatan putarnya naik otomatis ketika beban kerja CPU atau GPU meningkat.",
             0.22f,
             new Vector3(-0.26f, 0.035f, 0.14f),
-            new Vector3(-0.50f, 0.48f, 0.24f)
+            new Vector3(-0.65f, -0.27f, 0.42f)
         ),
         new ComponentInfo(
             "CopperHeatpipe",
@@ -88,7 +88,7 @@ public static class LabInteractionSetupTool
             "Panas dari permukaan CPU dan GPU langsung diserap oleh pelat tembaga, lalu mengalir lewat pipa menuju deretan sirip di dekat kipas. Tanpa jalur ini, suhu prosesor akan cepat naik dan performanya langsung diturunkan sistem.",
             0.44f,
             new Vector3(0f, 0.042f, 0.10f),
-            new Vector3(0f, 0.62f, 0.16f)
+            new Vector3(0f, -0.22f, 0.46f)
         ),
         new ComponentInfo(
             "Battery",
@@ -99,7 +99,7 @@ public static class LabInteractionSetupTool
             "Komponen ini yang membedakan laptop dari komputer meja karena menyimpan daya agar perangkat bisa dipakai di mana saja. Di dalamnya juga ada rangkaian pengatur arus supaya pengisian tetap stabil.",
             0.48f,
             new Vector3(0f, 0.028f, -0.14f),
-            new Vector3(0f, 0.12f, -0.34f)
+            new Vector3(-0.79f, -0.24f, -0.50f)
         ),
         new ComponentInfo(
             "RAM",
@@ -110,7 +110,7 @@ public static class LabInteractionSetupTool
             "Program yang sedang berjalan menyimpan data aktifnya di RAM supaya CPU bisa mengambilnya jauh lebih cepat dibanding membaca dari SSD. Sifatnya sementara, jadi seluruh isinya langsung bersih begitu laptop dimatikan.",
             0.24f,
             new Vector3(0.18f, 0.035f, -0.02f),
-            new Vector3(0.50f, 0.36f, -0.02f)
+            new Vector3(0.65f, -0.27f, -0.11f)
         ),
         new ComponentInfo(
             "SSD",
@@ -121,7 +121,7 @@ public static class LabInteractionSetupTool
             "Sistem operasi, aplikasi, dan seluruh dokumen tersimpan permanen di sini dalam bentuk memori flash. Karena tidak memakai piringan berputar seperti hard disk lama, proses menyalakan laptop dan membuka file terasa jauh lebih cepat.",
             0.24f,
             new Vector3(-0.18f, 0.035f, -0.04f),
-            new Vector3(-0.50f, 0.32f, -0.10f)
+            new Vector3(-0.65f, -0.27f, -0.11f)
         ),
         new ComponentInfo(
             "WiFiCard",
@@ -132,7 +132,7 @@ public static class LabInteractionSetupTool
             "Modul kecil ini menangani seluruh koneksi nirkabel laptop, baik ke router Wi-Fi maupun perangkat Bluetooth. Di sudutnya ada dua titik sambungan antena yang jalurnya ditarik naik ke sekeliling bingkai layar agar sinyal lebih stabil.",
             0.14f,
             new Vector3(0.24f, 0.035f, 0.14f),
-            new Vector3(0.50f, 0.44f, 0.24f)
+            new Vector3(0.65f, -0.27f, 0.42f)
         ),
         new ComponentInfo(
             "Touchpad",
@@ -143,7 +143,7 @@ public static class LabInteractionSetupTool
             "Di balik permukaannya yang rata, papan hijau kecil di bawahnya membaca perubahan muatan listrik dari sentuhan jari. Data posisi dan gestur lalu dikirim ke motherboard lewat kabel pita tipis.",
             0.26f,
             new Vector3(0f, 0.042f, -0.18f),
-            new Vector3(0f, 0.44f, -0.44f)
+            new Vector3(-0.13f, -0.27f, -0.30f)
         ),
         new ComponentInfo(
             "Speaker",
@@ -154,7 +154,7 @@ public static class LabInteractionSetupTool
             "Sinyal suara dari motherboard diubah menjadi getaran udara oleh sepasang driver kecil di kiri dan kanan bodi. Kotak hitam di sekelilingnya berfungsi sebagai ruang resonansi supaya suara tidak terdengar cempreng meski ruang laptop sempit.",
             0.34f,
             new Vector3(0f, 0.025f, -0.22f),
-            new Vector3(0f, 0.08f, -0.54f)
+            new Vector3(0.88f, -0.24f, -0.64f)
         ),
         new ComponentInfo(
             "IOBoard",
@@ -165,7 +165,7 @@ public static class LabInteractionSetupTool
             "Papan tambahan ini menampung colokan yang biasa kamu pakai di sisi laptop. Di sini terdapat port Ethernet RJ-45 untuk koneksi jaringan kabel yang stabil, port HDMI untuk layar tambahan, serta port USB dan audio.",
             0.24f,
             new Vector3(0.32f, 0.032f, -0.06f),
-            new Vector3(0.54f, 0.22f, -0.24f)
+            new Vector3(0.65f, -0.27f, -0.35f)
         )
     };
 
@@ -278,7 +278,7 @@ public static class LabInteractionSetupTool
 
         List<LaptopExplodeController.ExplodePart> explodeParts = new List<LaptopExplodeController.ExplodePart>();
 
-        // 1) Outer Shell: Display Lid (moves highest up with crisp gap above Keyboard Deck)
+        // Park the display behind the hardware so it leaves the top view clear.
         Transform disp = anchor.Find("Laptop_Display") ?? anchor.Find("Explode_Display");
         if (disp != null)
         {
@@ -298,7 +298,7 @@ public static class LabInteractionSetupTool
                 partTransform = wrap.transform,
                 inspectable = ic,
                 assembledLocalPos = assembled,
-                explodedLocalPos = assembled + new Vector3(0f, 0.84f, 0.12f),
+                explodedLocalPos = new Vector3(0f, -0.14f, 0.67f),
                 hideWhenAssembled = false
             });
         }
@@ -323,12 +323,12 @@ public static class LabInteractionSetupTool
                 partTransform = wrap.transform,
                 inspectable = ic,
                 assembledLocalPos = assembled,
-                explodedLocalPos = assembled + new Vector3(0f, 0.74f, -0.02f),
+                explodedLocalPos = new Vector3(0f, -0.30f, -0.78f),
                 hideWhenAssembled = false
             });
         }
 
-        // 3) Outer Shell: Bottom Cover (drops lowest to podium)
+        // The bottom cover stays below the hardware.
         Transform bot = anchor.Find("Laptop_BottomCover") ?? anchor.Find("Explode_BottomCover");
         if (bot != null)
         {
@@ -348,12 +348,12 @@ public static class LabInteractionSetupTool
                 partTransform = wrap.transform,
                 inspectable = ic,
                 assembledLocalPos = assembled,
-                explodedLocalPos = assembled + new Vector3(0f, -0.02f, 0f),
+                explodedLocalPos = new Vector3(0f, -0.48f, 0f),
                 hideWhenAssembled = false
             });
         }
 
-        // 4) All 12 Internal Hardware Components tucked inside assembled laptop & fanned out cleanly on Explode
+        GameObject showcasesRoot = GameObject.Find("LabRoom/ComponentShowcases");
         foreach (ComponentInfo info in InternalParts)
         {
             GameObject prefab = AssetDatabase.LoadAssetAtPath<GameObject>(info.assetPath);
@@ -369,14 +369,19 @@ public static class LabInteractionSetupTool
             if (inst == null) inst = Object.Instantiate(prefab, wrap.transform);
             inst.name = Path.GetFileNameWithoutExtension(info.assetPath);
             inst.transform.localPosition = Vector3.zero;
-            inst.transform.localRotation = Quaternion.identity;
+            // The imported battery is tilted. Turn its broad face up for the view from the steps.
+            inst.transform.localRotation = info.key == "Battery"
+                ? Quaternion.FromToRotation(new Vector3(-0.503234148f, 0.8319368f, -0.233744651f), Vector3.up)
+                : Quaternion.identity;
             inst.transform.localScale = Vector3.one;
 
             NormalizeAndCenterInParent(inst, wrap.transform, info.laptopScale);
 
             InspectableComponent ic = wrap.AddComponent<InspectableComponent>();
-            ic.Configure(info.displayName, info.category, info.spec, info.description, needsExplode: true);
-            FitPaddedBoxCollider(wrap, 0.16f, 0.10f);
+            Transform showcase = showcasesRoot != null ? FindShowcaseByKey(showcasesRoot.transform, info.key) : null;
+            ic.Configure(info.displayName, info.category, info.spec, info.description, needsExplode: true, showcase: showcase);
+            bool isSpeaker = info.key == "Speaker";
+            FitPaddedBoxCollider(wrap, isSpeaker ? 0.24f : 0.16f, isSpeaker ? 0.14f : 0.10f);
 
             explodeParts.Add(new LaptopExplodeController.ExplodePart
             {
