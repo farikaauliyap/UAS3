@@ -32,7 +32,7 @@ public class PlayerInteractor : MonoBehaviour
         if (promptBg != null) Destroy(promptBg);
     }
 
-    private void Update()
+    private void LateUpdate()
     {
         currentTarget = null;
 
@@ -49,17 +49,27 @@ public class PlayerInteractor : MonoBehaviour
 
         if (playerCamera == null) return;
 
-        Ray ray = new Ray(playerCamera.transform.position, playerCamera.transform.forward);
-        if (Physics.Raycast(ray, out RaycastHit hit, interactRange, ~0, QueryTriggerInteraction.Ignore))
+        Ray ray = playerCamera.ViewportPointToRay(new Vector3(0.5f, 0.5f));
+        currentTarget = FindTarget(ray);
+        if (currentTarget != null && (keyboard.eKey.wasPressedThisFrame || mouse.leftButton.wasPressedThisFrame))
+            currentTarget.Interact();
+    }
+
+    private IInteractable FindTarget(Ray ray)
+    {
+        bool hasHit = Physics.Raycast(ray, out RaycastHit hit, interactRange, Physics.DefaultRaycastLayers,
+            QueryTriggerInteraction.Ignore);
+
+        if (laptopExploder != null && laptopExploder.IsExploded && laptopExploder.ExplodeProgress >= 0.5f)
         {
-            IInteractable candidate = hit.collider.GetComponentInParent<IInteractable>();
-            if (candidate != null && !string.IsNullOrEmpty(candidate.GetPromptText()))
-            {
-                currentTarget = candidate;
-                if (keyboard.eKey.wasPressedThisFrame || mouse.leftButton.wasPressedThisFrame)
-                    currentTarget.Interact();
-            }
+            bool hitPodium = hasHit && hit.collider.transform.IsChildOf(laptopExploder.transform.parent);
+            float reach = hasHit && !hitPodium ? hit.distance : interactRange;
+            InspectableComponent part = laptopExploder.FindHoverTarget(ray, reach);
+            if (part != null) return part;
         }
+
+        IInteractable candidate = hasHit ? hit.collider.GetComponentInParent<IInteractable>() : null;
+        return string.IsNullOrEmpty(candidate?.GetPromptText()) ? null : candidate;
     }
 
     private void OnGUI()

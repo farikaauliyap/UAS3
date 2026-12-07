@@ -8,6 +8,9 @@ public class InspectManager : MonoBehaviour
 {
     public static InspectManager Instance { get; private set; }
 
+    private static readonly int BaseColor = Shader.PropertyToID("_BaseColor");
+    private static readonly int EmissionColor = Shader.PropertyToID("_EmissionColor");
+
     [Header("Inspect Stage")]
     [SerializeField] private float inspectDistance = 1.15f;
     [SerializeField] private float minZoomDistance = 0.45f;
@@ -21,6 +24,8 @@ public class InspectManager : MonoBehaviour
     private Camera cam;
 
     private InspectableComponent activeSource;
+    private Transform highlightedShowcase;
+    private MaterialPropertyBlock showcaseGlow;
     private GameObject inspectPivot;
     private Light inspectLight;
     private float currentZoom;
@@ -156,7 +161,40 @@ public class InspectManager : MonoBehaviour
         descText.text = target.description;
         holoCanvasObj.SetActive(true);
 
+        HighlightShowcase(target.LinkedShowcase);
+
         if (fps != null) fps.SetMovementEnabled(false);
+    }
+
+    private void HighlightShowcase(Transform showcase)
+    {
+        if (showcase == null || showcase == highlightedShowcase) return;
+
+        if (showcaseGlow == null)
+        {
+            Color amber = new Color(1f, 0.50f, 0.08f);
+            showcaseGlow = new MaterialPropertyBlock();
+            showcaseGlow.SetColor(BaseColor, amber);
+            showcaseGlow.SetColor(EmissionColor, amber * 2.2f);
+        }
+
+        SetShowcaseGlow(highlightedShowcase, null);
+        highlightedShowcase = showcase;
+        SetShowcaseGlow(highlightedShowcase, showcaseGlow);
+    }
+
+    private static void SetShowcaseGlow(Transform showcase, MaterialPropertyBlock glow)
+    {
+        if (showcase == null) return;
+        showcase.Find("FloorPad_GlowRing")?.GetComponent<Renderer>()?.SetPropertyBlock(glow);
+        showcase.Find("Sign_TopGlow")?.GetComponent<Renderer>()?.SetPropertyBlock(glow);
+        showcase.Find("Sign_BottomGlow")?.GetComponent<Renderer>()?.SetPropertyBlock(glow);
+    }
+
+    private void OnDestroy()
+    {
+        SetShowcaseGlow(highlightedShowcase, null);
+        if (Instance == this) Instance = null;
     }
 
     public void EndInspect()
